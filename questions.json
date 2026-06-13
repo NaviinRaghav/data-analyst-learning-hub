@@ -1,0 +1,27 @@
+[
+  {
+    "skill": "sql",
+    "question": "What is SQL?",
+    "answer": "Structured Query Language used to manage databases."
+  },
+  {
+    "skill": "sql",
+    "question": "Difference between WHERE and HAVING?",
+    "answer": "WHERE filters rows, HAVING filters groups."
+  },
+  {
+    "skill": "python",
+    "question": "What is Pandas?",
+    "answer": "Python library for data analysis."
+  },
+  {
+    "skill": "powerbi",
+    "question": "What is DAX?",
+    "answer": "Formula language used in Power BI."
+  },
+  {
+    "skill": "excel",
+    "question": "What is VLOOKUP?",
+    "answer": "Lookup function in Excel."
+  }
+]

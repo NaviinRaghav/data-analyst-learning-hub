@@ -1,0 +1,9 @@
+
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#0f172a;color:#fff}
+header{padding:1rem;display:flex;gap:1rem;flex-wrap:wrap;background:#111827;position:sticky;top:0}
+input{padding:.8rem;border-radius:8px;border:none;flex:1}
+main{display:grid;grid-template-columns:220px 1fr}
+#sidebar{padding:1rem;display:flex;flex-direction:column;gap:.5rem}
+button{padding:.8rem;border:none;border-radius:8px;cursor:pointer}
+.card{background:#1e293b;margin:1rem;padding:1rem;border-radius:12px}
+@media(max-width:768px){main{grid-template-columns:1fr}#sidebar{flex-direction:row;overflow:auto}}
